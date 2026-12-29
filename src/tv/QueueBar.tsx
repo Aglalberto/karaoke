@@ -85,7 +85,7 @@ export function QueueBar() {
             })}
           </ol>
           {items.length === 0 && (
-            <p class="pointer-events-none absolute inset-0 flex items-center px-4 text-sm text-neutral-600">Nenhuma música na fila</p>
+            <p class="pointer-events-none absolute inset-0 flex items-center px-4 text-sm text-neutral-300">Nenhuma música na fila</p>
           )}
         </div>
       </div>
@@ -97,8 +97,8 @@ function NowPlayingCard() {
   const cur = current.value;
   if (!cur) {
     return (
-      <div class="flex w-72 shrink-0 items-center gap-3 rounded-xl border border-white/[0.06] bg-surface px-4 text-neutral-600">
-        <span class="grid size-9 place-items-center rounded-full border border-white/10">
+      <div class="flex w-72 shrink-0 items-center gap-3 rounded-xl border border-white/[0.06] bg-surface px-4 text-neutral-300">
+        <span class="grid size-9 place-items-center rounded-full border border-white/25">
           <Play size={14} aria-hidden="true" />
         </span>
         <span class="text-sm font-medium">Nada tocando</span>
